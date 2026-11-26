@@ -20,7 +20,6 @@ nav_order: 2
 
 - Ana Isabel Pereira - UPB, Portugal
 - Ary Henrique - UFT, Brazil
-- Cosimo Distante - CNR / University of Salento, Italy
 - Edcarllos Santos - UFSB, Brazil
 - Elloa Guedes - UEA, Brazil
 - Esteban Clua - UFF, Brazil
@@ -35,7 +34,6 @@ nav_order: 2
 - Kennedy Fernandes - UFJF, Brazil
 - Marcos Bacis Ceddia - UFRRJ, Brazil
 - Pablo Muñoz - UFOP, Brazil
-- Paula Odete Fernandes - UPB, Portugal
 - Pedro Henrique Gonzalez - UFRJ, Brazil
 - Pedro Nuno Moura - UNIRIO, Brasil
 - Roberto Ivo Vaz - UPB, Portugal
