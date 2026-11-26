@@ -32,6 +32,7 @@ nav_order: 2
 - Jorge de Abreu Soares - UFCIRJ, Brazil
 - Kele Belloze - UFCIRJ, Brazil
 - Kennedy Fernandes - UFJF, Brazil
+- Leopoldo Lusquino Filho - Unesp, Brazil
 - Marcos Bacis Ceddia - UFRRJ, Brazil
 - Pablo Muñoz - UFOP, Brazil
 - Pedro Henrique Gonzalez - UFRJ, Brazil
