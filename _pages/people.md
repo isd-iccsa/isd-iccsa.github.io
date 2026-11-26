@@ -8,19 +8,19 @@ nav_order: 2
 
 #### Organizers
 
-- Ângela Ferreira – IPB, Portugal
-- Diego Brandão – Cefet/RJ, Brazil
-- Douglas O. Cardoso – Univ. Coimbra, Portugal
-- Eduardo Bezerra - Cefet/RJ, Brazil
-- Raphael Guerra – UFF, Brazil
-- Rui Pedro - IPB, Portugal
+- Angela Ferreira, Polytechnic University of Braganca, Portugal
+- Cosimo Distante, National Research Council of Italy, Italy
+- Diego Brandao, UFCIRJ, Brazil
+- Douglas Cardoso, University of Coimbra, Portugal
+- Paula Odete Fernandes, UNIAG, Polytechnic University of Braganca, Portugal
+- Raphael Guerra, UFF, Brazil
+
 
 #### Program Committee
 
-- Ana Isabel Pereira - IPB, Portugal
+- Ana Isabel Pereira - UPB, Portugal
 - Ary Henrique - UFT, Brazil
 - Cosimo Distante - CNR / University of Salento, Italy
-- Danielli Araújo Lima - IFTM, Brazil
 - Edcarllos Santos - UFSB, Brazil
 - Elloa Guedes - UEA, Brazil
 - Esteban Clua - UFF, Brazil
@@ -30,14 +30,13 @@ nav_order: 2
 - Hiago Rocha - LNCC, Brazil
 - Israel Mendonça dos Santos - Kumamoto University, Japan
 - Jader Lugon Junior - IFF, Brazil
-- Jorge de Abreu Soares - CEFET/RJ, Brazil
+- Jorge de Abreu Soares - UFCIRJ, Brazil
+- Kele Belloze - UFCIRJ, Brazil
 - Kennedy Fernandes - UFJF, Brazil
-- Leopoldo Lusquino Filho - Unesp, Brazil
 - Marcos Bacis Ceddia - UFRRJ, Brazil
 - Pablo Muñoz - UFOP, Brazil
-- Paula Odete Fernandes - IPB, Portugal
+- Paula Odete Fernandes - UPB, Portugal
 - Pedro Henrique Gonzalez - UFRJ, Brazil
 - Pedro Nuno Moura - UNIRIO, Brasil
-- Rafael Lima de Carvalho - UFT, Brazil
-- Roberto Ivo Vaz - IPB, Portugal
+- Roberto Ivo Vaz - UPB, Portugal
 - Wagner Rambaldi Telles - UFF, Brazil
